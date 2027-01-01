@@ -30,7 +30,7 @@ git clone https://github.com/<ban-than>/autocad-mcp.git
 cd autocad-mcp
 ```
 
-Hoặc sao chép toàn bộ thư mục `D:\autocad mcp` vào một vị trí bạn muốn (ví dụ `C:\autocad-mcp`).
+Hoặc sao chép toàn bộ thư mục `D:\autocad-mcp` vào một vị trí bạn muốn (ví dụ `C:\autocad-mcp`).
 
 ### Bước 2: Cài đặt Python dependencies
 

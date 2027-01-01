@@ -32,6 +32,6 @@ Write-Host "Cai dat xong!" -ForegroundColor Green
 Write-Host "BUOC TIEP THEO:" -ForegroundColor Yellow
 Write-Host "1. Mo AutoCAD 2022 (va mo mot ban ve bat ky)"
 Write-Host "2. Sua file claude_desktop_config.example.json, copy noi dung vao %APPDATA%\Claude\claude_desktop_config.json"
-Write-Host "3. Dieu chinh duong dan python.exe va server.py cho hop ly"
+Write-Host "3. Dieu chinh duong dan python.exe va server.py cho hop ly (D:\autocad-mcp\server.py)"
 Write-Host "4. Khoi dong lai Claude Desktop"
 Write-Host "5. Tho thu: 'Kiem tra ban ve AutoCAD hien dang mo'"
